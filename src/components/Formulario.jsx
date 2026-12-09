@@ -1,7 +1,6 @@
 function Formulario({ respuestas, setRespuestas }) {
   return (
     <div>
-
       <h2>¿Qué te describe mejor?</h2>
 
       <select
@@ -86,7 +85,6 @@ function Formulario({ respuestas, setRespuestas }) {
         <option value="protector">Protector</option>
         <option value="versatil">Versátil</option>
       </select>
-
     </div>
   );
 }

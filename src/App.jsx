@@ -6,6 +6,8 @@ import CartaPokemon from "./components/CartaPokemon";
 import { calcularPokemon } from "./lib/calcularPokemon";
 import { pokemones } from "./data/pokemones";
 
+import FormularioComentario from "./components/FormularioComentario";
+
 import "./styles/App.css";
 
 function App() {
@@ -58,14 +60,28 @@ function App() {
       )}
 
       {resultado && (
-        <CartaPokemon pokemon={resultado} />
+        <>
+          <CartaPokemon pokemon={resultado} />
+          <FormularioComentario pokemon={resultado.nombre} />
+        </>
       )}
+      
       <button onClick={() => {
         setResultado(null);
         setRespuestas({});
       }}>
         volver a intentar
       </button>
+    
+
+    <div className="equipo-pokemon">
+      <img
+        src="/pokemones.png"
+        alt="Equipo Pokémon"
+      />
+    </div>
+
+
     </div>
   );
 }

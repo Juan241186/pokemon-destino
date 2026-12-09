@@ -155,3 +155,22 @@ button:active {
     opacity: 0.4;
   }
 }
+
+.equipo-pokemon {
+  margin-top: 40px;
+
+  display: flex;
+  justify-content: right;
+}
+
+.equipo-pokemon img {
+  width: 350px;
+
+  max-width: 100%;
+
+  transition: 0.3s;
+}
+
+.equipo-pokemon img:hover {
+  transform: scale(1);
+}

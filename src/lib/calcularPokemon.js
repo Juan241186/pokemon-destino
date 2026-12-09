@@ -26,8 +26,6 @@ export function calcularPokemon(respuestas) {
     puntos[pokemon] += cantidad;
   }
 
-  // PERSONALIDAD
-
   if (respuestas.personalidad === "valiente") {
     sumar("charizard", 4);
     sumar("luxray", 3);
@@ -55,8 +53,6 @@ export function calcularPokemon(respuestas) {
     sumar("infernape", 2);
     sumar("typhlosion", 1);
   }
-
-  // ACTIVIDAD
 
   if (respuestas.actividad === "entrenar") {
     sumar("infernape", 4);
