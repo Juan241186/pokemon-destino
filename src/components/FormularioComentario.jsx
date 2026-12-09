@@ -6,20 +6,21 @@ function FormularioComentario({ pokemon }) {
 
   const guardarComentario = async () => {
     try {
-      const respuesta = await fetch(
+
+    const respuesta = await fetch(
         "https://microservicio-comentarios.onrender.com/comentarios",
         {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json"
-          },
-          body: JSON.stringify({
-            pokemon,
-            usuario,
-            comentario
-          })
-        }
-      );
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify({
+                pokemon,
+                usuario,
+                comentario
+            })
+        }   
+    );
 
       const datos = await respuesta.json();
 
@@ -64,4 +65,4 @@ function FormularioComentario({ pokemon }) {
   );
 }
 
-export default FormularioComentario;
+export default FormularioComentario; 
